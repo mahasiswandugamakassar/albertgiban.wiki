@@ -1,0 +1,1 @@
+Arsip dari mahasiswa dengan pemerintah daerah kami yaitu nduga masalah daerah kami ini banyak masalah yaitu free west papua
